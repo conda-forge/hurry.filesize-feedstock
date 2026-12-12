@@ -30,6 +30,7 @@ tests:
   - python:
       imports:
         - hurry
+        - hurry.filesize
       pip_check: true
       python_version:
         - ${{ python_min }}.*
@@ -39,7 +40,7 @@ about:
   homepage: https://pypi.org/project/hurry.filesize/
   license: ZPL-2.1
   license_file: LICENSE.txt
-  summary: A simple Python library for human readable file sizes (or anything sized in bytes).
+  summary: Python library for human readable file sizes.
   description: |
     A simple Python library for human readable file sizes (or anything sized in bytes).
 
