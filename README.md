@@ -7,7 +7,7 @@ Home: https://pypi.org/project/hurry.filesize/
 
 Package license: ZPL-2.1
 
-Summary: A simple Python library for human readable file sizes (or anything sized in bytes).
+Summary: Python library for human readable file sizes.
 
 A simple Python library for human readable file sizes (or anything sized in bytes).
 
